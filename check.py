@@ -11,7 +11,7 @@ vs = Chroma(
 )
 
 app = build_graph(vs)
-result = app.invoke({"question": "What is the total liabilities?", "documents": [], "answer": ""},
+result = app.invoke({"question": "How has the total liabilities changed?", "documents": [], "answer": "", "company": "Meta"},
 config={"tags": ["10k"], "metadata": {"Company": "Meta"}, "run_name": "rag-query"},
 )
 print(result["answer"])
